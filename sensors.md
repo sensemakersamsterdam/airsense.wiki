@@ -1,3 +1,3 @@
 # Sensors
 Links to sensor documentation and libraries.
-* Nova SDS 011 [Arduino library](https://www.arduino.cc/reference/en/libraries/nova-fitness-sds-dust-sensors-library/)
+* Nova SDS 011 A simple and cheap sensor measuring PM10 en PM25. All particulate matter sensors have a limited lifetime, this one's useful life can be extended considerably by specifying a duty cycle. The sensor will then only switch on after an interval. This [Arduino library](https://www.arduino.cc/reference/en/libraries/nova-fitness-sds-dust-sensors-library/) makes use of that duty cycle.
